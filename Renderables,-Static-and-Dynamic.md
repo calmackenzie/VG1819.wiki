@@ -1,3 +1,5 @@
+**_This article needs improving! (Will add more info later - Callum)_**
+
 Renderables have to add themselves to the appropriate render queue (static or dynamic).
 
 For dynamic, put this in your constructor:
