@@ -20,7 +20,8 @@ Rules:
 - Keep identifiers always in lower case. 
 - Multi-word identifiers? just stick them to the end of each other. no need for an underscore.  
 - If an attribute is optional, encapsulate the code with this if statement:   
-```if (p_jsonfile->find("identifier") != p_jsonfile->end()) {  
+```
+if (p_jsonfile->find("identifier") != p_jsonfile->end()) {  
      // Code here  
 }
 ```
@@ -28,7 +29,8 @@ Rules:
 What do List:  
 - Strings, Ints, Floats, Bools:   
 In the respective files like within the component data type, reading such an attribute is as easy as adding the following.  
-```if (p_jsonfile->find("identifier") != p_jsonfile->end()) {   
+```
+if (p_jsonfile->find("identifier") != p_jsonfile->end()) {   
 	variable = p_jsonfile->operator[]("identifier");  
 }
 ```
@@ -37,19 +39,22 @@ In files they are represented with: "value" for strings with quotes, everything 
 - Static Sized Arrays:  
 For example vectors, which will always be composed of x, y and z only. all specific indexes within are treated like the above.  
 In the case of vectors, programmatically this is sufficient:   
-```if (p_jsonfile->find("identifier") != p_jsonfile->end()) {
+```
+if (p_jsonfile->find("identifier") != p_jsonfile->end()) {
 	vectorVariable = glm::vec3(p_jsonfile->operator[]("identifier")[0], p_jsonfile->operator[]("identifier")[1],   p_jsonfile->operator[]("identifier")[2]);  
 }
 ```
 
 - Dynamic Sized Arrays with no child identifiers:  
 Add a reference to the son, then iterate from the son's first child, to the end.    
-```fileSon = p_jsonfile->operator[]("identifier");  
+```
+fileSon = p_jsonfile->operator[]("identifier");  
 for (it = fileSon.begin(); it != fileSon.end(); it++)  
     // Code here. Obviously this is pseudo code and missing the iterator class.
 ```
 
 - Dynamic Sized Arrays with child identifiers:
 Just add a reference to the son and check identifiers within that son.   
-```fileSon = p_jsonfile->operator[]("identifier");
+```
+fileSon = p_jsonfile->operator[]("identifier");
 ```
