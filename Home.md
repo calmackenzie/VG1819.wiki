@@ -3,3 +3,5 @@
 [Adding to the wiki](https://github.com/calmackenzie/VG1819/wiki/Adding-to-the-wiki)
 
 [Renderables, Static and Dynamic](https://github.com/calmackenzie/VG1819/wiki/Renderables,-Static-and-Dynamic)
+
+[Highlighting Tiles (for ManipulateTile)](https://github.com/calmackenzie/VG1819/wiki/Highlighting-Tiles-for-ManipulateTile-ability)
