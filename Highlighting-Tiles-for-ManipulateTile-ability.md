@@ -1,5 +1,5 @@
 # Highlighting Tiles
-The highlighting system for manipulating tiles involves UseAbilityWhenClicked component, ManipulateTile ability, AbilityManager, ManipulateTileOnClick component, BoardCreator, and TileInfo component.
+The highlighting system for manipulating tiles involves `UseAbilityWhenClicked `component, `ManipulateTile `ability, `AbilityManager`, `ManipulateTileOnClick `component, `BoardCreator`, and `TileInfo `component.
 
 To see how it works, run the project from the AbilityComponent branch and click on the test unit on the screen. The clickable box on the unit is small, along the bottom middle of the unit graphic. Once clicked, the tiles should turn blue, you can then click on any tile to manipulate it, and if done so, the tiles will unhighlight. In the console window, clicking on a tile will display information about who highlighted the tile and who owns the tile.
 
