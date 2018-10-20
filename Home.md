@@ -7,3 +7,5 @@
 [Highlighting Tiles (for ManipulateTile)](https://github.com/calmackenzie/VG1819/wiki/Highlighting-Tiles-for-ManipulateTile-ability)
 
 [Unit Move](https://github.com/calmackenzie/VG1819/wiki/Unit-Move)
+
+[Sounds](https://github.com/calmackenzie/VG1819/wiki/Sound)
