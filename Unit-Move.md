@@ -7,3 +7,10 @@ Then the board creator will highlight tiles that are in the range(it won't check
 After unit move listen to the event, it will set its current tile to that tile. Unit move will deregister the event. Then it will let unit knows it already moved. It cannot move again this turn.
 
 And in unit move's Update function, the unit will move itself to target tile in some frames. It will move horizontally first then vertically. 
+
+###setTile
+
+Units have to set on the board using `setTile` function. It has two overloaded function.
+One takes a tile game object. The other one takes coordinates of tile.
+First function set position immediately. Second function will look for the tile and set position in `Update()`.
+Should always use second function when board isn't created. 
