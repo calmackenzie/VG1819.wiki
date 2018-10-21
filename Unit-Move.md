@@ -8,7 +8,7 @@ After unit move listen to the event, it will set its current tile to that tile. 
 
 And in unit move's Update function, the unit will move itself to target tile in some frames. It will move horizontally first then vertically. 
 
-###setTile
+### setTile
 
 Units have to set on the board using `setTile` function. It has two overloaded function.
 One takes a tile game object. The other one takes coordinates of tile.
