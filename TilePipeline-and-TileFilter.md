@@ -4,7 +4,8 @@ They are components of board manager, but used for unit interaction.
 
 Normally, board manager will find tiles using mode.
 
-`kitten::Event::TileList list;
+`
+kitten::Event::TileList list;
 
 	if (p_data->getString("mode") == "range")
 
@@ -34,7 +35,8 @@ Then put name of filters you want to use in string value, from "filter0", "filte
 If there's no "filter", unit interaction manager will assign 0.
 Below is how unit interaction manager send event. 
 
-`if (m_ad->m_intValue.find("filter") != m_ad->m_intValue.end())
+`
+if (m_ad->m_intValue.find("filter") != m_ad->m_intValue.end())
 
 	{
 
@@ -68,7 +70,8 @@ Below is how unit interaction manager send event.
 
 Below is how board manager apply filter.
 
-`//apply filter
+`
+//apply filter
 
 	int filterNum = p_data->getInt("filter");
 
