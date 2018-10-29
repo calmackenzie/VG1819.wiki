@@ -11,3 +11,10 @@
 [Sounds](https://github.com/calmackenzie/VG1819/wiki/Sound)
 
 [Enabling or Disabling GameObjects and Components](https://github.com/calmackenzie/VG1819/wiki/Enabling-and-Disabling-GameObjects-and-Components)
+
+[Kibble Related Content](kibble) - Includes databank and parsing.  
+ 
+### Components 
+[DeckComponent](DeckComponent)  
+  
+  
