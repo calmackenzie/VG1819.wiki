@@ -7,3 +7,7 @@
 [Highlighting Tiles (for ManipulateTile)](https://github.com/calmackenzie/VG1819/wiki/Highlighting-Tiles-for-ManipulateTile-ability)
 
 [Unit Move](https://github.com/calmackenzie/VG1819/wiki/Unit-Move)
+
+[Sounds](https://github.com/calmackenzie/VG1819/wiki/Sound)
+
+[Enabling or Disabling GameObjects and Components](https://github.com/calmackenzie/VG1819/wiki/Enabling-and-Disabling-GameObjects-and-Components)
