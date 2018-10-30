@@ -31,20 +31,23 @@ With those above some generate events, which are listed below:
 - Card_Drawn:  
 Shows what card has been drawn from the deck.   
 "playerID" (int): who the card belongs to.   
-"cardID" (int): the card/unit index from the databank.   
+"cardID" + index (int): the card/unit index from the databank of the ith card. ie. cardID0 for 1st, cardID1 for 2nd and so on.    
 "placement" (int): is the offset position from the top card drawn. 0 being the first card on top, 1 being the next card underneath it.  
-   
+"count" (int): total count of drawn cards
+
 - Card_Peeked:  
 Shows what card has been peeked at from the deck.   
 "playerID" (int): who the card belongs to.   
-"cardID" (int): the card/unit index from the databank.   
+"cardID" + index (int): the card/unit index from the databank of the ith card. ie. cardID0 for 1st, cardID1 for 2nd and so on.    
 "placement" (int): is the offset position from the top card peeked at. 0 being the first card on top, 1 being the next card underneath it.  
+"count" (int): total count of peeked cards   
    
 - Card_Discarded:  
 Shows what card has been discarded from the deck.   
 "playerID" (int): who the card belongs to.   
-"cardID" (int): the card/unit index from the databank.   
+"cardID" + index (int): the card/unit index from the databank of the ith card. ie. cardID0 for 1st, cardID1 for 2nd and so on.    
 "placement" (int): is the offset position from the top card discarded. 0 being the first card on top, 1 being the next card underneath it.  
+"count" (int): total count of discarded cards   
 
 - Deck_Empty:  
 Shows that the deck is now empty, and that the previous events failed to actually complete.   
