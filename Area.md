@@ -29,4 +29,4 @@ Possible value: "point","span","lineV","lineH","square","triangle"
 
 ### "area_filter"
 
-There can be filter of area as well. Just use "area_filter" for number of filter and then "area_filter0".
+There can be filter of area as well. Just use "area_filter" for number of filter and then actual filters you want in "area_filter0","area_filter1"...
