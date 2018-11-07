@@ -23,7 +23,7 @@ Possible value: "point","span","lineV","lineH","square","triangle"
 
 "lineH" is a line go through pivot and pass by origin. It's perpendicular to line of pivot-origin. It has direction. It requires "area_len". It uses half of length to extends to two sides of pivot, so length 2 and 3 will result same.
 
-"square" is a square which has pivot as center. It requires "area_min" and "area_max". It also uses half of length, so "area_max" 2 and 3 will result same. Can be fixed.
+"square" is a square which has pivot as center. It requires "area_min" and "area_max". Can be fixed.
 
 "triangle" is a combination of "lineV" and "span". It has direction. It will span its area as it goes farther. It requires "area_len".
 
