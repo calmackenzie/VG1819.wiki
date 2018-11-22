@@ -13,12 +13,16 @@ Where the sprites are not uniform.  In this case, download ShoeBox: https://rend
 And open open it up.
 Click on the "Animation" tab located at the bottom.
 ![](https://i.imgur.com/6xvTliv.png)
+
 Then drag your sheet onto "Frame Sheet" like so:
 ![](https://i.imgur.com/tSl7qGT.png)
+
 You will see something like this:
 ![](https://i.imgur.com/9uUHCMB.png)
+
 If your sprites are really close together you need to add padding in the advanced settings menu.
 ![](https://i.imgur.com/9MjouQX.png)
+
 In the above image you can see the bounding boxes for the sprites. It is easy to see the problem where the character will look like they are moving because the width of the sprite changes in this picture.  I am not sure how to solve this; there may be another tool online to auto-generate better sheets than ShoeBox (ShoeBox may even have an option to fix this, I am not sure). It may even be possible to combine two tools to fix this problem -- ShoeBox has a tool to extract the individual images, if another tool exists to construct from individual images then this problem would be solved. Native uniform sheets ( like the dwarf sheet ) are laid out to not have this problem.
 
 Finally click apply, and then save. It will save your new sheet in the same folder you dragged it in from.
