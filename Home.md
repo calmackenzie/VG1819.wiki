@@ -23,6 +23,7 @@
 [Map](https://github.com/calmackenzie/VG1819/wiki/Map)
  
 ### Components 
-[DeckComponent](DeckComponent)  
+[DeckComponent](DeckComponent)
+[CameraMoveByEvent](CameraMoveByEvent)  
   
   
