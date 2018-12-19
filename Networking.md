@@ -42,6 +42,8 @@ Classes involved:
 ***
 
 ## Sending and Receiving Data
+- [Sending Ability Data](https://github.com/calmackenzie/VG1819/wiki/Networking---Sending-Ability-Data)
+
 The way you should go about sending and receiving data is by the send packet functions in `ClientGame`, the sendTo functions in ServerNetwork, and in the update loops in `ClientGame` or `ServerGame`.
 
 If you must send a packet outside of these locations, then the most basic way to send data would be to create a `Packet`, fill it with data, serialize it into a `char` array, and then sending it via `NetworkServices::sendMessage`, passing in the `SOCKET` of the client or server you are sending to, the `char` buffer with the data serialized inside, and the size of the buffer (the sizeof the `Packet` being sent).
