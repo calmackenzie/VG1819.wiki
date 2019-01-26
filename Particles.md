@@ -1,3 +1,6 @@
+# Related
+[Universal PFX](https://github.com/calmackenzie/VG1819/wiki/Universal-PFX-System)
+
 ## Making Particle Systems
 The particle system component is called `K_ParticleSystem`.  It simply takes in a path to an effect, and wraps around the particle system I made for Graphics.
 
