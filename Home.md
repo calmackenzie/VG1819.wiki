@@ -14,6 +14,8 @@
 
 [Particles](https://github.com/calmackenzie/VG1819/wiki/Particles)
 
+[Projectiles](https://github.com/calmackenzie/VG1819/wiki/Projectiles)
+
 [Enabling or Disabling GameObjects and Components](https://github.com/calmackenzie/VG1819/wiki/Enabling-and-Disabling-GameObjects-and-Components)
 
 [Coroutines](https://github.com/calmackenzie/VG1819/wiki/K_Routines-(coroutines))
