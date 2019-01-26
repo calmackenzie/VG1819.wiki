@@ -1,4 +1,5 @@
 # Related
+[Testing your particle system](https://github.com/calmackenzie/VG1819/wiki/Testing-your-Particle-System)
 [Universal PFX](https://github.com/calmackenzie/VG1819/wiki/Universal-PFX-System)
 
 ## Making Particle Systems
