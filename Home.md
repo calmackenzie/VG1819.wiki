@@ -12,6 +12,8 @@
 
 [Sprites](https://github.com/calmackenzie/VG1819/wiki/Sprites)
 
+[Particles](https://github.com/calmackenzie/VG1819/wiki/Particles)
+
 [Enabling or Disabling GameObjects and Components](https://github.com/calmackenzie/VG1819/wiki/Enabling-and-Disabling-GameObjects-and-Components)
 
 [Coroutines](https://github.com/calmackenzie/VG1819/wiki/K_Routines-(coroutines))
