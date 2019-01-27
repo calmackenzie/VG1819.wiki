@@ -12,7 +12,7 @@ Recall that particles are made up of Effects, emitters, and affectors.  Effects 
 
 ### Effects
 
-Lets take a look at the XML of an effect. This is the xml foor the death effect (`data/particles/universal/effects/deathEffect.xml`). 
+Lets take a look at the XML of an effect. This is the xml for the death effect (`data/particles/universal/effects/deathEffect.xml`). 
 ```
 <Effect>
 	<Emitter path = "data/particles/universal/emitters/arcaneBlastEmitter.xml" x="0" y="-0.5" z="-0.5"/>
