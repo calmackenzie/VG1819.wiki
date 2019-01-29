@@ -12,12 +12,12 @@ Check out the gameobject `data/gameobjects/UniversalPfx.txt`.
 			"effects" : [
 				{
 					"name" : "UnitDeath",
-					"path" : "data/particles/universal/effects/deathEffect.xml",
+					"path" : "Universal Pfx/UnitDeathUPFX.json",
 					"poolednumber" : 6
 				},
 				{
 					"name" : "BurnExplosion",
-					"path" : "data/particles/abilities/effects/burnExplosion.xml",
+					"path" : "Universal Pfx/BurnExplosionUPFX.json",
 					"poolednumber" : 2
 				}
 			],
@@ -26,9 +26,10 @@ Check out the gameobject `data/gameobjects/UniversalPfx.txt`.
     ]
 }
 ```
-Currently, if the particle system is a continuous system it will just play forever. This can be changed really easily -- just @Callum to fix it and give me a couple of hours.
 
 Example of playing an effect through this system: 
 ```
 UniversalPfx::getInstance()->playEffect(m_effectName, getTransform().getTranslation());
 ```
+
+The system will simply take a pooled instance of the GameObject and enable it at the transform position.
