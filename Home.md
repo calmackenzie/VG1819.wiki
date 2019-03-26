@@ -1,7 +1,12 @@
 # VICTORUM WIKI!
-## Table of Contents
-[Adding to the wiki](https://github.com/calmackenzie/VG1819/wiki/Adding-to-the-wiki)
 
+## Table of Contents
+
+### Gameplay / Github stuff
+[Adding to the wiki](https://github.com/calmackenzie/VG1819/wiki/Adding-to-the-wiki)
+[Game Modes](https://github.com/calmackenzie/VG1819/wiki/Game-Mode)
+
+### Coding stuff
 [Renderables, Static and Dynamic](https://github.com/calmackenzie/VG1819/wiki/Renderables,-Static-and-Dynamic)
 
 [Highlighting Tiles (for ManipulateTile)](https://github.com/calmackenzie/VG1819/wiki/Highlighting-Tiles-for-ManipulateTile-ability)
