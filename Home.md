@@ -4,6 +4,7 @@
 
 ### Gameplay / Github stuff
 [Adding to the wiki](https://github.com/calmackenzie/VG1819/wiki/Adding-to-the-wiki)
+
 [Game Modes](https://github.com/calmackenzie/VG1819/wiki/Game-Mode)
 
 ### Coding stuff
